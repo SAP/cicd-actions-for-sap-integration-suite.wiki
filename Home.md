@@ -1,1 +1,10 @@
+# CI/CD Actions for SAP Integration Suite
+
 Welcome to the cicd-actions-for-sap-integration-suite wiki!
+
+## 📋 What's New
+
+| Version | Highlights |
+|---------|------------|
+| [v1.2.0](What's-new-v1.2.0) | Create Release Workflow, restructuring to `templates/` |
+| [v1.1.0](What's-new-v1.1.0) | Environment-specific deployment configuration |

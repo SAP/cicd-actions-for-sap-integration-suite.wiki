@@ -1,12 +1,9 @@
+# What's New in v1.1.0
 
-## What’s New
-
-## v1.1.0
-
-The `Deployment_INTEGRATION_FLOW.json` format has been extended with new, optional capabilities.  
+The `Deployment_INTEGRATION_FLOW.json` format has been extended with new, optional capabilities.
 ✅ **Fully backwards compatible** — existing files continue to work unchanged.
 
-### New Features
+## New Features
 
 - **New top‑level fields per iFlow**
   - `Rank` (default: `"100"`) – controls deployment order (lower deploys first)
@@ -19,9 +16,8 @@ The `Deployment_INTEGRATION_FLOW.json` format has been extended with new, option
   - Top‑level values act as defaults
   - Legacy flat keys (e.g. `"DEV": "true"`) remain supported
 
-### Notes
+## Notes
 
 - No mandatory changes required
 - `LogLevel` and `Runtimes` are currently logged only (not yet sent to the BTP API)
 - API integration will follow in a future release
-
