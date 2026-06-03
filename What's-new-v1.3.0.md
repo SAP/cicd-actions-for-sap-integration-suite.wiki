@@ -11,7 +11,7 @@ Two separate GitHub Apps are used:
 | **CICD Reader App** | Reads workflow files and configuration from the `cicd-actions` repository |
 | **Consumer Bot App** | Generates short-lived cross-organisation tokens for the consumer repository |
 
-PAT fallbacks have been removed. GitHub App credentials are now required for all workflows.
+PAT fallbacks remain available for existing workflows. New implementations use GitHub App credentials only.
 
 ---
 
@@ -21,13 +21,12 @@ A new workflow syncs **Access Policies** from a development environment to all o
 
 ### New Reusable Workflow
 
-- **`btp-download-upload-access-policies.yml`** — Downloads access policies from a source environment and uploads them to target environments via a matrix strategy
+- **`btp-download-upload-access-policies.yml`** — Downloads access policies from a source environment and uploads them to TST
 
 ### Key Capabilities
 
 - Authenticates via GitHub App (Pattern B) for cross-organisation token generation
-- Target environments are discovered automatically from the environment configuration
-- Supports `PRD` as a deployment target
+- Uploads to TST only
 
 ---
 
